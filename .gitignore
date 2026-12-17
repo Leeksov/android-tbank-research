@@ -1,0 +1,27 @@
+# samples and binaries (not distributed)
+*.apk
+*.xapk
+*.so
+*.so.*
+*.dex
+raw/
+jadx/
+# IDA
+*.i64
+*.idb
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.asm
+# tool outputs
+dec/
+dec_*/
+verify/
+*.log
+*.caves
+*.sites
+*.ctx.json
+__pycache__/
+.DS_Store

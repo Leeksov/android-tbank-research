@@ -1,0 +1,3 @@
+blob_603ca_108.bin {'type': 1, 'flags': 1, 'serial': 1, 'bodylen': 4, 'fields': {'PATH': '/re/frida/HostSession', 'INTERFACE': 're.frida.HostSession16', 'SIGNATURE': 'u', 'MEMBER': 'Ping'}, 'body': '1e000000'}
+blob_603ca_136.bin {'type': 1, 'flags': 0, 'serial': 2, 'bodylen': 8, 'fields': {'PATH': '/re/frida/HostSession', 'INTERFACE': 're.frida.HostSession16', 'SIGNATURE': 'a{sv}', 'MEMBER': 'EnumerateProcesses'}, 'body': '0000000000000000'}
+blob_604cc_161.bin {'type': 1, 'flags': 0, 'serial': 2, 'bodylen': 33, 'fields': {'PATH': '/re/frida/HostSession', 'INTERFACE': 're.frida.HostSession17', 'SIGNATURE': 'a{sv}', 'MEMBER': 'EnumerateProcesses'}, 'body': '19000000000000000500000073636f7065000173000000000400000066756c6c00'}
